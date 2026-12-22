@@ -1,0 +1,99 @@
+
+===== nr-ar =====
+  standardization: {"n_input": 9362, "n_kept": 6983, "n_duplicate_rows": 2263, "n_label_conflicts": 56, "rejected_too_small": 16, "rejected_mw_high": 7, "rejected_no_carbon": 91, "rejected_parse_error": 2, "rejected_inchi_error": 0}
+  protocol                                    n          ROC-AUC             AUPR
+  A_original_random_cv_with_duplicates     9360  0.8322 +/- 0.023  0.6030 +/- 0.049
+  B_dedup_random_cv                        6927  0.8320 +/- 0.032  0.6239 +/- 0.064
+  C_dedup_scaffold_split                   6927  0.5785 +/- 0.149  0.2071 +/- 0.245
+  unseen test scaffolds under C: 100%
+  (1013s)
+
+===== nr-ar-lbd =====
+  standardization: {"n_input": 8599, "n_kept": 6506, "n_duplicate_rows": 1988, "n_label_conflicts": 22, "rejected_too_small": 13, "rejected_mw_high": 6, "rejected_no_carbon": 84, "rejected_parse_error": 2, "rejected_inchi_error": 0}
+  protocol                                    n          ROC-AUC             AUPR
+  A_original_random_cv_with_duplicates     8597  0.9014 +/- 0.023  0.7404 +/- 0.050
+  B_dedup_random_cv                        6484  0.8789 +/- 0.026  0.6664 +/- 0.058
+  C_dedup_scaffold_split                   6484  0.8352 +/- 0.054  0.3307 +/- 0.294
+  unseen test scaffolds under C: 100%
+  (605s)
+
+===== nr-aromatase =====
+  standardization: {"n_input": 7226, "n_kept": 5582, "n_duplicate_rows": 1546, "n_label_conflicts": 32, "rejected_no_carbon": 80, "rejected_too_small": 12, "rejected_mw_high": 4, "rejected_parse_error": 2, "rejected_inchi_error": 0}
+  protocol                                    n          ROC-AUC             AUPR
+  A_original_random_cv_with_duplicates     7224  0.8847 +/- 0.015  0.5680 +/- 0.044
+  B_dedup_random_cv                        5550  0.8469 +/- 0.011  0.4177 +/- 0.032
+  C_dedup_scaffold_split                   5550  0.7672 +/- 0.016  0.2422 +/- 0.068
+  unseen test scaffolds under C: 100%
+  (45s)
+
+===== nr-er =====
+  standardization: {"n_input": 7697, "n_kept": 5970, "n_duplicate_rows": 1626, "n_label_conflicts": 160, "rejected_mw_high": 7, "rejected_no_carbon": 80, "rejected_too_small": 12, "rejected_parse_error": 2, "rejected_inchi_error": 0}
+  protocol                                    n          ROC-AUC             AUPR
+  A_original_random_cv_with_duplicates     7695  0.7588 +/- 0.007  0.5506 +/- 0.020
+  B_dedup_random_cv                        5810  0.7801 +/- 0.026  0.5096 +/- 0.055
+  C_dedup_scaffold_split                   5810  0.6314 +/- 0.138  0.2828 +/- 0.233
+  unseen test scaffolds under C: 100%
+  (47s)
+
+===== nr-er-lbd =====
+  standardization: {"n_input": 8753, "n_kept": 6702, "n_duplicate_rows": 1943, "n_label_conflicts": 61, "rejected_too_small": 14, "rejected_no_carbon": 87, "rejected_mw_high": 5, "rejected_parse_error": 2, "rejected_inchi_error": 0}
+  protocol                                    n          ROC-AUC             AUPR
+  A_original_random_cv_with_duplicates     8751  0.8739 +/- 0.020  0.6486 +/- 0.055
+  B_dedup_random_cv                        6641  0.8729 +/- 0.012  0.6192 +/- 0.035
+  C_dedup_scaffold_split                   6641  0.8095 +/- 0.032  0.3111 +/- 0.133
+  unseen test scaffolds under C: 100%
+  (51s)
+
+===== nr-ppar-gamma =====
+  standardization: {"n_input": 8184, "n_kept": 6215, "n_duplicate_rows": 1866, "n_label_conflicts": 15, "rejected_too_small": 15, "rejected_mw_high": 3, "rejected_no_carbon": 83, "rejected_parse_error": 2, "rejected_inchi_error": 0}
+  protocol                                    n          ROC-AUC             AUPR
+  A_original_random_cv_with_duplicates     8182  0.8822 +/- 0.026  0.5346 +/- 0.048
+  B_dedup_random_cv                        6200  0.8331 +/- 0.038  0.3570 +/- 0.048
+  C_dedup_scaffold_split                   6200  0.8576 +/- 0.028  0.3329 +/- 0.068
+  unseen test scaffolds under C: 100%
+  (52s)
+
+===== sr-are =====
+  standardization: {"n_input": 7167, "n_kept": 5630, "n_duplicate_rows": 1454, "n_label_conflicts": 65, "rejected_mw_high": 2, "rejected_no_carbon": 71, "rejected_parse_error": 1, "rejected_too_small": 9, "rejected_inchi_error": 0}
+  protocol                                    n          ROC-AUC             AUPR
+  A_original_random_cv_with_duplicates     7166  0.8674 +/- 0.006  0.6492 +/- 0.018
+  B_dedup_random_cv                        5565  0.8526 +/- 0.016  0.5665 +/- 0.031
+  C_dedup_scaffold_split                   5565  0.7688 +/- 0.015  0.3395 +/- 0.095
+  unseen test scaffolds under C: 100%
+  (45s)
+
+===== sr-atad5 =====
+  standardization: {"n_input": 9091, "n_kept": 6807, "n_duplicate_rows": 2177, "n_label_conflicts": 24, "rejected_mw_high": 6, "rejected_no_carbon": 86, "rejected_too_small": 13, "rejected_parse_error": 2, "rejected_inchi_error": 0}
+  protocol                                    n          ROC-AUC             AUPR
+  A_original_random_cv_with_duplicates     9089  0.9177 +/- 0.013  0.6070 +/- 0.031
+  B_dedup_random_cv                        6783  0.8641 +/- 0.011  0.3880 +/- 0.067
+  C_dedup_scaffold_split                   6783  0.8421 +/- 0.036  0.2710 +/- 0.079
+  unseen test scaffolds under C: 100%
+  (54s)
+
+===== sr-hse =====
+  standardization: {"n_input": 8150, "n_kept": 6237, "n_duplicate_rows": 1812, "n_label_conflicts": 47, "rejected_parse_error": 2, "rejected_no_carbon": 83, "rejected_mw_high": 1, "rejected_too_small": 15, "rejected_inchi_error": 0}
+  protocol                                    n          ROC-AUC             AUPR
+  A_original_random_cv_with_duplicates     8148  0.8307 +/- 0.026  0.4631 +/- 0.039
+  B_dedup_random_cv                        6190  0.8192 +/- 0.028  0.3877 +/- 0.051
+  C_dedup_scaffold_split                   6190  0.7950 +/- 0.048  0.3270 +/- 0.120
+  unseen test scaffolds under C: 100%
+  (50s)
+
+===== sr-mmp =====
+  standardization: {"n_input": 7320, "n_kept": 5601, "n_duplicate_rows": 1633, "n_label_conflicts": 48, "rejected_mw_high": 4, "rejected_too_small": 12, "rejected_no_carbon": 69, "rejected_parse_error": 1, "rejected_inchi_error": 0}
+  protocol                                    n          ROC-AUC             AUPR
+  A_original_random_cv_with_duplicates     7319  0.9418 +/- 0.005  0.8199 +/- 0.016
+  B_dedup_random_cv                        5553  0.9287 +/- 0.010  0.7578 +/- 0.020
+  C_dedup_scaffold_split                   5553  0.8773 +/- 0.035  0.6000 +/- 0.204
+  unseen test scaffolds under C: 100%
+  (49s)
+
+===== sr-p53 =====
+  standardization: {"n_input": 8634, "n_kept": 6526, "n_duplicate_rows": 1999, "n_label_conflicts": 25, "rejected_mw_high": 7, "rejected_too_small": 14, "rejected_no_carbon": 86, "rejected_parse_error": 2, "rejected_inchi_error": 0}
+  protocol                                    n          ROC-AUC             AUPR
+  A_original_random_cv_with_duplicates     8632  0.9155 +/- 0.006  0.6635 +/- 0.004
+  B_dedup_random_cv                        6501  0.8705 +/- 0.011  0.4602 +/- 0.060
+  C_dedup_scaffold_split                   6501  0.8077 +/- 0.019  0.2058 +/- 0.102
+  unseen test scaffolds under C: 100%
+  (58s)

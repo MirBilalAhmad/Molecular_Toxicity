@@ -1,0 +1,78 @@
+{
+  "clintox:FDA_APPROVED": {
+    "A_original_random_cv_with_duplicates": [
+      0.7946560691458152,
+      0.08101860019244546,
+      0.9783328035426185,
+      0.012186211361243185,
+      1487
+    ],
+    "B_dedup_random_cv": [
+      0.6559181718664477,
+      0.08263840790408734,
+      0.9827683240070261,
+      0.003478757795871763,
+      1344
+    ],
+    "C_dedup_scaffold_split": [
+      0.6156488459763485,
+      0.12202409312173115,
+      0.9744947094235457,
+      0.011056593857824225,
+      1344
+    ],
+    "_standardize_report": {
+      "n_input": 1491,
+      "n_kept": 1391,
+      "n_duplicate_rows": 65,
+      "n_label_conflicts": 47,
+      "rejected_no_carbon": 21,
+      "rejected_parse_error": 4,
+      "rejected_too_small": 1,
+      "rejected_mw_high": 9,
+      "rejected_inchi_error": 0
+    },
+    "_n_seeds_used": 17,
+    "_n_seeds_skipped_degenerate": 8,
+    "_n_actives": 1305,
+    "_n_inactives": 39
+  },
+  "clintox:CT_TOX": {
+    "A_original_random_cv_with_duplicates": [
+      0.8446582824290335,
+      0.028089783470447487,
+      0.3626728410978524,
+      0.12300637242673242,
+      1487
+    ],
+    "B_dedup_random_cv": [
+      0.7610240948988574,
+      0.039150694376592396,
+      0.2935691338904909,
+      0.07138342097252429,
+      1345
+    ],
+    "C_dedup_scaffold_split": [
+      0.6358333573014365,
+      0.12189435532322901,
+      0.24275176420453007,
+      0.16996924596534918,
+      1345
+    ],
+    "_standardize_report": {
+      "n_input": 1491,
+      "n_kept": 1391,
+      "n_duplicate_rows": 65,
+      "n_label_conflicts": 46,
+      "rejected_no_carbon": 21,
+      "rejected_parse_error": 4,
+      "rejected_too_small": 1,
+      "rejected_mw_high": 9,
+      "rejected_inchi_error": 0
+    },
+    "_n_seeds_used": 23,
+    "_n_seeds_skipped_degenerate": 2,
+    "_n_actives": 57,
+    "_n_inactives": 1288
+  }
+}

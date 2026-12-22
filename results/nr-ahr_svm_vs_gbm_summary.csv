@@ -1,0 +1,5 @@
+,roc_auc,roc_auc,aupr,aupr,mcc,mcc,f1,f1,balanced_acc,balanced_acc,sensitivity,sensitivity,specificity,specificity
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,,,,,,,
+LightGBM,0.8755,0.0216,0.5995,0.0596,0.4192,0.0862,0.4445,0.159,0.7123,0.1103,0.5279,0.3,0.8966,0.0902
+Tanimoto-SVM,0.8623,0.033,0.5539,0.0697,0.3182,0.1041,0.2798,0.1468,0.6169,0.1109,0.3111,0.3744,0.9227,0.158

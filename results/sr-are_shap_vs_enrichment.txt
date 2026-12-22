@@ -1,0 +1,17 @@
+{
+  "split_diagnostics": {
+    "n_train": 4452,
+    "n_test": 557,
+    "n_scaffolds_train": 423,
+    "n_scaffolds_test": 557,
+    "n_scaffolds_shared": 0,
+    "frac_test_scaffolds_unseen": 1.0
+  },
+  "test_roc_auc": 0.6917568365138698,
+  "test_aupr": 0.39601580912868173,
+  "shap_vs_enrichment": {
+    "n": 1769,
+    "spearman_rho": -0.0554202867129661,
+    "p_value": 0.0197484804372509
+  }
+}
